@@ -12,6 +12,8 @@ The following requirements must be fulfilled for the reduction class
    * The reducer concept methods must be implemented
    * The exposed result_view_type must be defined in the memory space where the object is used 
 
+Note: Even for tagged reductions, i.e., when specifying a tag in the policy, potential init/join/final member functions must be untagged.
+
 ## Example
 
 This example performs a custom reduction on an array using a custom class and reducer. 
@@ -122,5 +124,4 @@ int main(int argc, char* argv[]) {
   }
   Kokkos::finalize();
 }
-```
- 
+``` 
